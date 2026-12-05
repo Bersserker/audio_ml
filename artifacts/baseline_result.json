@@ -1,0 +1,12 @@
+{
+  "model": "baseline",
+  "parameters": 258842,
+  "trainable_parameters": 258842,
+  "training_seconds": 68.19003784199958,
+  "preprocessing_seconds": 0.0,
+  "total_seconds": 68.19003784199958,
+  "best_epoch": 7,
+  "validation_auc": 0.858155501045097,
+  "evaluated_species": 188,
+  "public_score": null
+}
