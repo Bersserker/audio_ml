@@ -1,0 +1,15 @@
+{
+  "model": "augmented",
+  "parameters": 258842,
+  "trainable_parameters": 258842,
+  "setup_seconds": 0.004501030998653732,
+  "training_seconds": 2981.4835470780017,
+  "best_epoch": 15,
+  "val_auc": 0.8489803735852369,
+  "excluded_species": 39,
+  "epochs": 15,
+  "seed": 42,
+  "split_hash": "26c0397a1494afc99abeae4713382e7de15ea4811485e6bc557eb5583aff7565",
+  "train_records": 12202,
+  "val_records": 3241
+}

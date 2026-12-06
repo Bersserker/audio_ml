@@ -1,0 +1,11 @@
+{
+  "model": "augmented",
+  "filename": "bkcdon/XC704581.ogg",
+  "offset_s": 2.4501875,
+  "mean_bce": 0.192999005317688,
+  "primary_label": "bkcdon",
+  "labels": [
+    "bkcdon"
+  ],
+  "top_prediction": "litnig1"
+}

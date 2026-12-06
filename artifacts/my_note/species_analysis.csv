@@ -1,0 +1,235 @@
+primary_label,auc,val_positive,val_negative,excluded_reason,train_primary_records,train_positive,common_name,scientific_name,class_name
+1161364,0.9908529048207664,5,3236,,6,6,Guyalna cuta,Guyalna cuta,Insecta
+116570,,0,3241,нет положительных,1,1,Southern Spectacled Caiman,Caiman yacare,Reptilia
+1176823,0.8206236492744674,2,3239,,10,10,Wrestler Frog,Leptodactylus luctator,Amphibia
+1491113,,0,3241,нет положительных,0,0,Guaraní leaf-litter frog,Adenomera guarani,Amphibia
+1595929,,0,3241,нет положительных,5,5,Uruguay Harlequin Frog,Lysapsus limellum,Amphibia
+209233,,0,3241,нет положительных,2,2,Feral Horse,Equus caballus,Mammalia
+22930,0.9996913580246912,1,3240,,5,5,Basin White-lipped Frog,Leptodactylus syphax,Amphibia
+22956,0.999793920659454,6,3235,,26,26,Mustached Frog,Leptodactylus mystacinus,Amphibia
+22961,0.944135802469136,1,3240,,5,5,Pointedbelly Frog,Leptodactylus podicipinus,Amphibia
+22967,0.725,1,3240,,7,7,Marbled White-lipped Frog,Leptodactylus elenae,Amphibia
+22973,0.9650304531846804,12,3229,,51,51,Whistling Grass Frog,Leptodactylus fuscus,Amphibia
+22983,1.0,2,3239,,8,8,Pepper Frog,Leptodactylus labyrinthicus,Amphibia
+22985,0.9782407407407409,1,3240,,5,5,Peter's Jungle Frog,Leptodactylus petersii,Amphibia
+23150,,0,3241,нет положительных,1,1,Central Dwarf Frog,Physalaemus centralis,Amphibia
+23154,,0,3241,нет положительных,5,5,Bahia Dwarf Frog,Physalaemus albifrons,Amphibia
+23158,0.920605498918752,4,3237,,21,22,Pale-legged Weeping Frog,Physalaemus albonotatus,Amphibia
+23176,,0,3241,нет положительных,4,4,Cope's Swamp Froglet,Pseudopaludicola mystacalis,Amphibia
+23724,0.8479938271604939,1,3240,,0,0,Waxy Monkey Tree Frog,Phyllomedusa sauvagii,Amphibia
+24279,0.9414113277623026,10,3231,,37,40,Lesser Snouted Tree Frog,Scinax nasicus,Amphibia
+24285,0.9920580964153276,5,3236,,14,14,Snouted Tree Frog,Scinax fuscovarius,Amphibia
+24287,0.9444444444444444,1,3240,,10,11,Brown-bordered Snouted Tree Frog,Scinax fuscomarginatus,Amphibia
+24321,,0,3241,нет положительных,2,2,Mato Grosso Snouted Tree Frog,Scinax acuminatus,Amphibia
+244024,0.9866578702266378,20,3221,,80,80,Giant Cicada,Quesada gigas,Insecta
+25073,,0,3241,нет положительных,0,0,Chiasmocleis mehelyi,Chiasmocleis mehelyi,Amphibia
+25092,0.9949938195302844,5,3236,,21,24,Two-colored oval frog,Elachistocleis bicolor,Amphibia
+25214,,0,3241,нет положительных,3,3,Muller's Termite Frog,Dermatonotus muelleri,Amphibia
+326272,0.9938195302843016,5,3236,,23,26,Weeping Frog,Physalaemus biligonigerus,Amphibia
+41970,0.8314294535350417,2,3239,,19,19,Jaguar,Panthera onca,Mammalia
+43435,1.0,3,3238,,11,11,Black Howling Monkey,Alouatta caraya,Mammalia
+47144,0.8459448714550755,7,3234,,36,36,Domestic Dog,Canis familiaris,Mammalia
+47158son01,,0,3241,нет положительных,0,0,Insect sonotype01,Insect son01,Insecta
+47158son02,,0,3241,нет положительных,0,0,Insect sonotype02,Insect son02,Insecta
+47158son03,,0,3241,нет положительных,0,0,Insect sonotype03,Insect son03,Insecta
+47158son04,,0,3241,нет положительных,0,0,Insect sonotype04,Insect son04,Insecta
+47158son05,,0,3241,нет положительных,0,0,Insect sonotype05,Insect son05,Insecta
+47158son06,,0,3241,нет положительных,0,0,Insect sonotype06,Insect son06,Insecta
+47158son07,,0,3241,нет положительных,0,0,Insect sonotype07,Insect son07,Insecta
+47158son08,,0,3241,нет положительных,0,0,Insect sonotype08,Insect son08,Insecta
+47158son09,,0,3241,нет положительных,0,0,Insect sonotype09,Insect son09,Insecta
+47158son10,,0,3241,нет положительных,0,0,Insect sonotype10,Insect son10,Insecta
+47158son11,,0,3241,нет положительных,0,0,Insect sonotype11,Insect son11,Insecta
+47158son12,,0,3241,нет положительных,0,0,Insect sonotype12,Insect son12,Insecta
+47158son13,,0,3241,нет положительных,0,0,Insect sonotype13,Insect son13,Insecta
+47158son14,,0,3241,нет положительных,0,0,Insect sonotype14,Insect son14,Insecta
+47158son15,,0,3241,нет положительных,0,0,Insect sonotype15,Insect son15,Insecta
+47158son16,,0,3241,нет положительных,0,0,Insect sonotype16,Insect son16,Insecta
+47158son17,,0,3241,нет положительных,0,0,Insect sonotype17,Insect son17,Insecta
+47158son18,,0,3241,нет положительных,0,0,Insect sonotype18,Insect son18,Insecta
+47158son19,,0,3241,нет положительных,0,0,Insect sonotype19,Insect son19,Insecta
+47158son20,,0,3241,нет положительных,0,0,Insect sonotype20,Insect son20,Insecta
+47158son21,,0,3241,нет положительных,0,0,Insect sonotype21,Insect son21,Insecta
+47158son22,,0,3241,нет положительных,0,0,Insect sonotype22,Insect son22,Insecta
+47158son23,,0,3241,нет положительных,0,0,Insect sonotype23,Insect son23,Insecta
+47158son24,,0,3241,нет положительных,0,0,Insect sonotype24,Insect son24,Insecta
+47158son25,,0,3241,нет положительных,0,0,Insect sonotype25,Insect son25,Insecta
+476521,0.887962962962963,1,3240,,2,2,Cuyaba Dwarf Frog,Physalaemus nattereri,Amphibia
+516975,,0,3241,нет положительных,1,1,Hooded Capuchin,Sapajus cay,Mammalia
+517063,,0,3241,нет положительных,0,0,Southern Orange-legged Leaf Frog,Pithecopus azureus,Amphibia
+555123,0.5802469135802469,1,3240,,2,2,Usina Tree Frog,Boana lundii,Amphibia
+555145,0.9993825254708244,2,3239,,7,7,Polka-dot Tree Frog,Boana punctata,Amphibia
+555146,0.9979932077801792,2,3239,,16,16,Chaco Tree Frog,Boana raniceps,Amphibia
+64898,0.9975308641975308,1,3240,,2,2,Yungas de la Paz Poison Frog,Ameerega picta,Amphibia
+65377,0.8663366336633663,9,3232,,37,37,Lesser Tree Frog,Dendropsophus minutus,Amphibia
+65380,0.9991965389369593,5,3236,,18,18,Dwarf Tree Frog,Dendropsophus nanus,Amphibia
+66971,0.956776782957703,2,3239,,3,3,Paraguayan Swimming Frog,Pseudis platensis,Amphibia
+67107,0.9992281568385304,2,3239,,12,15,Rococo Toad,Rhinella diptycha,Amphibia
+67252,1.0,1,3240,,5,5,Milk Frog,Trachycephalus typhonius,Amphibia
+70711,,0,3241,нет положительных,2,2,Cei's White-lipped Frog,Leptodactylus macrosternum,Amphibia
+738183,1.0,1,3240,,4,4,White-coated Titi,Plecturocebus pallescens,Mammalia
+74113,0.921604938271605,1,3240,,9,9,Highland,Bos taurus,Mammalia
+74580,0.0095679012345678,1,3240,,2,2,Black-tailed Marmoset,Mico melanurus,Mammalia
+760266,0.8924050632911392,2,3239,,5,5,Prionacris erosa,Prionacris erosa,Insecta
+ashgre1,0.764667501826913,48,3193,,65,71,Ashy-headed Greenlet,Hylophilus pectoralis,Aves
+astcra1,0.915528606965174,25,3216,,77,80,Ash-throated Crake,Mustelirallus albicollis,Aves
+bafcur1,0.8121943670690189,10,3231,,41,43,Bare-faced Curassow,Crax fasciolata,Aves
+baffal1,0.8608660851383578,19,3222,,81,85,Barred Forest-Falcon,Micrastur ruficollis,Aves
+banana,0.8171439133278358,44,3197,,80,114,Bananaquit,Coereba flaveola,Aves
+barant1,0.7730995454950539,35,3206,,80,115,Barred Antshrike,Thamnophilus doliatus,Aves
+batbel1,0.8165279541708326,23,3218,,80,106,Bare-throated Bellbird,Procnias nudicollis,Aves
+baymac,0.8774674004067472,26,3215,,80,102,Blue-and-yellow Macaw,Ara ararauna,Aves
+bbwduc,0.928499816430851,22,3219,,80,84,Black-bellied Whistling Duck,Dendrocygna autumnalis,Aves
+bcwfin2,0.7748960005838563,17,3224,,41,44,Black-capped Warbling Finch,Microspingus melanoleucus,Aves
+bkcdon,0.8930134927635662,19,3222,,83,100,Black-capped Donacobius,Donacobius atricapilla,Aves
+bkhpar,0.9587783297112698,20,3221,,80,83,Nanday Parakeet,Aratinga nenday,Aves
+blchaw1,0.8840315508531124,13,3228,,45,46,Black-collared Hawk,Busarellus nigricollis,Aves
+blheag1,0.8695203352995964,20,3221,,80,80,Black Hawk-Eagle,Spizaetus tyrannus,Aves
+blttit1,0.7535131225459806,15,3226,,56,58,Black-tailed Tityra,Tityra cayana,Aves
+bncfly,0.6817830365510777,40,3201,,80,97,Brown-crested Flycatcher,Myiarchus tyrannulus,Aves
+bobfly1,0.7408182796985285,26,3215,,81,102,Boat-billed Flycatcher,Megarynchus pitangua,Aves
+brcmar1,0.8123360455293228,28,3213,,74,84,Brown-chested Martin,Progne tapera,Aves
+brnowl,0.9241074200558832,20,3221,,80,80,American Barn Owl,Tyto furcata,Aves
+bucmot4,0.8249931933567161,39,3202,,72,86,Amazonian Motmot,Momotus momota,Aves
+bucpar,0.9768115942028984,21,3220,,80,86,Blue-crowned Parakeet,Thectocercus acuticaudatus,Aves
+bufpar,0.8923233343694954,24,3217,,81,97,Turquoise-fronted Amazon,Amazona aestiva,Aves
+bunibi1,0.803795435653291,33,3208,,80,89,Buff-necked Ibis,Theristicus caudatus,Aves
+burowl,0.8278950636448307,20,3221,,80,81,Burrowing Owl,Athene cunicularia,Aves
+camfli1,0.9054435647309969,23,3218,,79,85,Campo Flicker,Colaptes campestris,Aves
+chacha1,0.8819007214851244,23,3218,,80,118,Chaco Chachalaca,Ortalis canicollis,Aves
+chbmoc1,0.8061792199723234,22,3219,,80,86,Chalk-browed Mockingbird,Mimus saturninus,Aves
+chobla1,0.7809423040563143,43,3198,,77,144,Chopi Blackbird,Gnorimopsar chopi,Aves
+chvcon1,0.8162159819726124,36,3205,,74,77,Chestnut-vented Conebill,Conirostrum speciosum,Aves
+cibspi1,0.9075669228730452,7,3234,,34,35,Cinereous-breasted Spinetail,Synallaxis hypospodia,Aves
+coffal1,0.7408606921029282,21,3220,,80,89,Collared Forest-Falcon,Micrastur semitorquatus,Aves
+compau,0.8351267918354628,32,3209,,80,99,Pauraque,Nyctidromus albicollis,Aves
+compot1,0.9371998431833776,19,3222,,81,92,Common Potoo,Nyctibius griseus,Aves
+crbthr1,0.7102034750182398,23,3218,,80,102,Creamy-bellied Thrush,Turdus amaurochalinus,Aves
+crebec1,0.8190692666586912,26,3215,,57,58,Crested Becard,Pachyramphus validus,Aves
+dwatin1,0.9773078110527942,2,3239,,21,21,Dwarf Tinamou,Taoniscus nanus,Aves
+epaori4,0.6858167721236966,35,3206,,74,79,Variable Oriole,Icterus pyrrhopterus,Aves
+eulfly1,0.8006796011565378,23,3218,,82,91,Euler's Flycatcher,Lathrotriccus euleri,Aves
+fabwre1,0.8246234867982081,13,3228,,66,90,Fawn-breasted Wren,Cantorchilus guarayanus,Aves
+fepowl,0.8675189435257501,43,3198,,80,101,Ferruginous Pygmy Owl,Glaucidium brasilianum,Aves
+ficman1,0.87786568759265,18,3223,,48,49,Fiery-capped Manakin,Machaeropterus pyrocephalus,Aves
+flawar1,0.768207145839858,48,3193,,77,94,Flavescent Warbler,Myiothlypis flaveola,Aves
+fotfly,0.8814182194616977,21,3220,,63,67,Fork-tailed Flycatcher,Tyrannus savana,Aves
+fusfly1,0.7621241040822686,32,3209,,74,84,Fuscous Flycatcher,Cnemotriccus fuscatus,Aves
+gilhum1,0.8993000386481728,29,3212,,74,80,Gilded Hummingbird,Hylocharis chrysura,Aves
+giwrai1,0.7868973989663646,22,3219,,79,81,Giant Wood Rail,Aramides ypecaha,Aves
+glteme1,0.9163629737609328,49,3192,,54,57,Glittering-throated Emerald,Chionomesa fimbriata,Aves
+grasal3,0.8676119402985074,25,3216,,81,158,Bluish-grey Saltator,Saltator coerulescens,Aves
+greani1,0.8371856566283763,20,3221,,80,88,Greater Ani,Crotophaga major,Aves
+greant1,0.7361452239539141,42,3199,,80,118,Great Antshrike,Taraba major,Aves
+greela,0.7597140806316545,26,3215,,77,91,Greenish Elaenia,Myiopagis viridicata,Aves
+grekis,0.6701043479212493,117,3124,,80,273,Great Kiskadee,Pitangus sulphuratus,Aves
+grepot1,0.9726313030216376,13,3228,,59,61,Great Potoo,Nyctibius grandis,Aves
+gretho2,0.9665116279069768,16,3225,,84,109,Greater Thornbird,Phacellodomus ruber,Aves
+greyel,0.9217169476486248,21,3220,,80,80,Greater Yellowlegs,Tringa melanoleuca,Aves
+grfdov1,0.9078333851414362,24,3217,,79,110,Grey-fronted Dove,Leptotila rufaxilla,Aves
+grhtan1,0.9276156902461826,32,3209,,64,65,Grey-headed Tanager,Eucometis penicillata,Aves
+gycwor1,0.9282165039929016,21,3220,,80,83,Grey-cowled Wood Rail,Aramides cajaneus,Aves
+horscr1,0.9170728303345216,29,3212,,78,83,Horned Screamer,Anhima cornuta,Aves
+houspa,0.9124219742210932,23,3218,,80,107,House Sparrow,Passer domesticus,Aves
+hyamac1,0.944371322390833,12,3229,,53,55,Hyacinth Macaw,Anodorhynchus hyacinthinus,Aves
+larela1,0.8084713646313175,19,3222,,81,88,Large Elaenia,Elaenia spectabilis,Aves
+lesela1,0.6938246268656717,25,3216,,77,79,Lesser Elaenia,Elaenia chiriquensis,Aves
+lesgrf1,0.9261715125270646,8,3233,,22,22,Lesser Grass-Finch,Emberizoides ypiranganus,Aves
+limpki,0.8684708666075126,21,3220,,80,89,Limpkin,Aramus guarauna,Aves
+linwoo1,0.5915304018752294,22,3219,,81,89,Lineated Woodpecker,Dryocopus lineatus,Aves
+litcuc2,0.7488068005309385,22,3219,,78,81,Little Cuckoo,Coccycua minuta,Aves
+litnig1,0.9324394927843204,22,3219,,80,85,Little Nightjar,Setopagis parvula,Aves
+mabpar,0.9795975040020908,19,3222,,81,86,Maroon-bellied Parakeet,Pyrrhura frontalis,Aves
+magant1,0.9752091726061356,14,3227,,50,58,Mato Grosso Antbird,Cercomacra melanaria,Aves
+magtan2,0.7864631782945737,16,3225,,60,60,Magpie Tanager,Cissopis leverianus,Aves
+masgna1,0.6979971419640066,42,3199,,70,85,Masked Gnatcatcher,Polioptila dumicola,Aves
+nacnig1,0.5426584234930448,6,3235,,12,12,Nacunda Nighthawk,Chordeiles nacunda,Aves
+ocecra1,0.7897744825455669,4,3237,,11,11,Ocellated Crake,Rufirallus schomburgkii,Aves
+oliwoo1,0.827120544761802,23,3218,,81,90,Olivaceous Woodcreeper,Sittasomus griseicapillus,Aves
+orbtro3,0.9346810684571596,17,3224,,64,66,Orange-backed Troupial,Icterus croconotus,Aves
+orwpar,0.7563605182926829,41,3200,,79,86,Orange-winged Amazon,Amazona amazonica,Aves
+osprey,0.9295017075442408,20,3221,,80,80,Osprey,Pandion haliaetus,Aves
+pabspi1,0.9409500155231296,20,3221,,80,86,Pale-breasted Spinetail,Synallaxis albescens,Aves
+palhor3,0.766084132384782,8,3233,,63,68,Pale-legged Hornero,Furnarius leucopus,Aves
+paltan1,0.8269336129373537,33,3208,,80,97,Palm Tanager,Thraupis palmarum,Aves
+phecuc1,0.8610544217687075,21,3220,,80,80,Pheasant Cuckoo,Dromococcyx phasianellus,Aves
+picpig2,0.8196793461175731,60,3181,,74,122,Picazuro Pigeon,Patagioenas picazuro,Aves
+pirfly1,0.7482030426676034,23,3218,,80,113,Piratic Flycatcher,Legatus leucophaius,Aves
+plasla1,0.7969351300532749,50,3191,,69,84,Planalto Slaty Antshrike,Thamnophilus pelzelni,Aves
+platyr1,0.9179256118031628,7,3234,,29,31,Plain Inezia,Inezia inornata,Aves
+plcjay1,0.7916952530301545,19,3222,,81,92,Plush-crested Jay,Cyanocorax chrysops,Aves
+pluibi1,0.8311145510835914,11,3230,,57,70,Plumbeous Ibis,Theristicus caerulescens,Aves
+purjay1,0.9549597024178548,15,3226,,62,75,Purplish Jay,Cyanocorax cyanomelas,Aves
+pvttyr1,0.8811372375036971,21,3220,,81,103,Pearly-vented Tody-Tyrant,Hemitriccus margaritaceiventer,Aves
+ragmac1,0.9810562967559556,18,3223,,82,85,Red-and-green Macaw,Ara chloropterus,Aves
+rebscy1,0.7550763930074276,22,3219,,81,88,Red-billed Scythebill,Campylorhamphus trochilirostris,Aves
+recfin1,0.7981748254857499,28,3213,,74,82,Red-crested Finch,Coryphospingus cucullatus,Aves
+redjun,0.7327639751552795,21,3220,,80,89,Red Junglefowl,Gallus gallus,Aves
+relser1,0.7196930646672914,40,3201,,79,83,Red-legged Seriema,Cariama cristata,Aves
+rinkin1,0.934028393966282,21,3220,,81,83,Ringed Kingfisher,Megaceryle torquata,Aves
+rivwar1,0.8780743687052985,17,3224,,83,86,Riverbank Warbler,Myiothlypis rivularis,Aves
+roahaw,0.6986294517807123,28,3213,,80,109,Roadside Hawk,Rupornis magnirostris,Aves
+rubthr1,0.8347230529967701,26,3215,,81,130,Rufous-bellied Thrush,Turdus rufiventris,Aves
+rufcac2,0.986495673671199,5,3236,,24,29,Rufous Cacholote,Pseudoseisura unirufa,Aves
+rufcas2,0.9049341959005824,28,3213,,30,31,Rufous Casiornis,Casiornis rufus,Aves
+rufgna3,0.8660161090458488,13,3228,,89,94,Rufous Gnateater,Conopophaga lineata,Aves
+rufhor2,0.7850101699258476,39,3202,,81,173,Rufous Hornero,Furnarius rufus,Aves
+rufnig1,0.9340245457992896,18,3223,,83,87,Rufous Nightjar,Antrostomus rufus,Aves
+ruftho1,0.9745748795796234,17,3224,,83,89,Rufous-fronted Thornbird,Phacellodomus rufifrons,Aves
+ruftof1,0.6848676600666803,46,3195,,63,69,Rusty-fronted Tody-Flycatcher,Poecilotriccus latirostris,Aves
+rumfly1,0.6799008122461732,40,3201,,80,91,Rusty-margined Flycatcher,Myiozetetes cayanensis,Aves
+ruther1,0.7772886960115727,15,3226,,71,76,Rufescent Tiger Heron,Tigrisoma lineatum,Aves
+rutjac1,0.7671985815602838,45,3196,,78,94,Rufous-tailed Jacamar,Galbula ruficauda,Aves
+sabspa1,0.9688758129451844,12,3229,,57,59,Saffron-billed Sparrow,Arremon flavirostris,Aves
+saffin,0.7042904901983492,82,3159,,80,102,Saffron Finch,Sicalis flaveola,Aves
+saytan1,0.7726024462449361,32,3209,,75,92,Sayaca Tanager,Thraupis sayaca,Aves
+scadov1,0.8256254225828261,51,3190,,80,115,Scaled Dove,Columbina squammata,Aves
+schpar1,0.9172809172809172,22,3219,,81,87,Scaly-headed Parrot,Pionus maximiliani,Aves
+scther1,0.8833720930232558,16,3225,,85,85,Scale-throated Hermit,Phaethornis eurynome,Aves
+shcfly1,0.7932830756250114,34,3207,,76,89,Short-crested Flycatcher,Myiarchus ferox,Aves
+shshaw,0.705557280347718,20,3221,,80,80,Sharp-shinned Hawk,Accipiter striatus,Aves
+shtnig1,0.9295178941141672,21,3220,,80,81,Short-tailed Nighthawk,Lurocalis semitorquatus,Aves
+sibtan2,0.8355977321440917,27,3214,,81,110,Silver-beaked Tanager,Ramphocelus carbo,Aves
+smbani,0.7134935801090737,29,3212,,80,95,Smooth-billed Ani,Crotophaga ani,Aves
+smbtin1,0.8396100011963152,26,3215,,72,86,Small-billed Tinamou,Crypturellus parvirostris,Aves
+sobcac1,0.6772354536247509,19,3222,,83,89,Solitary Cacique,Cacicus solitarius,Aves
+sobtyr1,0.7382334598947156,34,3207,,81,107,Southern Beardless Tyrannulet,Camptostoma obsoletum,Aves
+socfly1,0.7539924879076931,23,3218,,80,101,Social Flycatcher,Myiozetetes similis,Aves
+sofspi1,0.7553576986350097,28,3213,,81,106,Sooty-fronted Spinetail,Synallaxis frontalis,Aves
+souant1,0.8903157703864885,24,3217,,80,85,Southern Antpipit,Corythopis delalandi,Aves
+soulap1,0.759860814171648,43,3198,,80,126,Southern Lapwing,Vanellus chilensis,Aves
+souscr1,0.8908893219238048,22,3219,,80,95,Southern Screamer,Chauna torquata,Aves
+spbant3,0.861576516013376,18,3223,,82,94,Spot-backed Antshrike,Hypoedaleus guttatus,Aves
+spispi1,0.9746662527165476,20,3221,,80,81,Spix's Spinetail,Synallaxis spixi,Aves
+sptnig1,,0,3241,нет положительных,3,3,Spot-tailed Nightjar,Antiurus maculicaudus,Aves
+squcuc1,0.6867508075128603,26,3215,,80,86,Common Squirrel-Cuckoo,Piaya cayana,Aves
+stbwoo2,0.906473880597015,25,3216,,78,90,Straight-billed Woodcreeper,Dendroplex picus,Aves
+strcuc1,0.8164432439642524,28,3213,,80,99,Striped Cuckoo,Tapera naevia,Aves
+strher2,0.8223688295560385,20,3221,,81,81,Striated Heron,Butorides striata,Aves
+strowl1,0.8878997205836697,20,3221,,80,80,Striped Owl,Asio clamator,Aves
+swthum1,0.8673437500000001,41,3200,,65,68,Swallow-tailed Hummingbird,Eupetomena macroura,Aves
+swtman1,0.8522263707391274,27,3214,,80,113,Swallow-tailed Manakin,Chiroxiphia caudata,Aves
+tattin1,0.7804240582835114,19,3222,,81,101,Tataupa Tinamou,Crypturellus tataupa,Aves
+thlwre1,0.7502144335995268,21,3220,,82,142,Thrush-like Wren,Campylorhynchus turdinus,Aves
+toctou1,0.8126426052686164,27,3214,,79,83,Toco Toucan,Ramphastos toco,Aves
+trokin,0.7647682271554628,38,3203,,80,135,Tropical Kingbird,Tyrannus melancholicus,Aves
+trsowl,0.950951735434494,22,3219,,80,87,Tropical Screech Owl,Megascops choliba,Aves
+undtin1,0.8025851785581152,85,3156,,80,192,Undulated Tinamou,Crypturellus undulatus,Aves
+varant1,0.9022999771309091,19,3222,,82,101,Variable Antshrike,Thamnophilus caerulescens,Aves
+watjac1,0.915380065069506,21,3220,,82,91,Wattled Jacana,Jacana jacana,Aves
+wesfie1,0.9408343951125484,19,3222,,81,86,Western Fire-eye,Pyriglena maura,Aves
+wfwduc1,0.9361788933789243,24,3217,,80,82,White-faced Whistling Duck,Dendrocygna viduata,Aves
+whbant2,0.885997521685254,13,3228,,62,62,White-bearded Antshrike,Biatas nigropectus,Aves
+whbwar2,0.9065585221980752,20,3221,,80,107,White-browed Warbler,Myiothlypis leucoblephara,Aves
+whiwoo1,0.8766449590617991,23,3218,,79,79,White Woodpecker,Melanerpes candidus,Aves
+whlspi1,0.9256559766763848,7,3234,,52,55,White-lored Spinetail,Synallaxis albilora,Aves
+whnjay1,0.7771384136858477,26,3215,,76,79,White-naped Jay,Cyanocorax cyanopogon,Aves
+whtdov,0.6584336642412361,92,3149,,82,239,White-tipped Dove,Leptotila verreauxi,Aves
+whwpic1,0.8223856209150326,45,3196,,40,42,White-wedged Piculet,Picumnus albosquamatus,Aves
+y00678,0.8659790002957705,21,3220,,80,82,Crested Caracara,Caracara plancus,Aves
+yebcar,0.9746600741656366,5,3236,,22,24,Yellow-billed Cardinal,Paroaria capitata,Aves
+yebela1,0.7886946035574314,31,3210,,80,110,Yellow-bellied Elaenia,Elaenia flavogaster,Aves
+yecmac,0.9552736523652364,9,3232,,37,40,Golden-collared Macaw,Primolius auricollis,Aves
+yecpar,0.7122902494331067,91,3150,,80,127,Yellow-chevroned Parakeet,Brotogeris chiriri,Aves
+yehcar1,0.8892732558139536,16,3225,,66,66,Yellow-headed Caracara,Daptrius chimachima,Aves
+yeofly1,0.8333293456155042,26,3215,,81,100,Yellow-olive Flatbill,Tolmomyias sulphurescens,Aves

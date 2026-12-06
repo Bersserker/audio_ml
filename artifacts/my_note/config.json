@@ -1,0 +1,22 @@
+{
+  "seed": 42,
+  "sample_rate": 32000,
+  "duration": 5,
+  "n_samples": 160000,
+  "n_fft": 1024,
+  "win_length": 1024,
+  "hop_length": 320,
+  "n_mels": 128,
+  "fmin": 20,
+  "fmax": 16000.0,
+  "n_splits": 5,
+  "fold": 0,
+  "num_classes": 234,
+  "epochs": 15,
+  "batch_size": 32,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.01,
+  "num_workers": 2,
+  "max_records_per_species": 100,
+  "device": "cuda"
+}

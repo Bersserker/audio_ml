@@ -1,0 +1,4 @@
+model,submission_id,status,public_score,file_sha256
+baseline,,не отправлена,,
+augmented,,не отправлена,,
+pretrained,,не отправлена,,

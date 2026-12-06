@@ -1,0 +1,39 @@
+{
+  "split_hash": "26c0397a1494afc99abeae4713382e7de15ea4811485e6bc557eb5583aff7565",
+  "models": [
+    "baseline",
+    "augmented",
+    "pretrained"
+  ],
+  "best_model": "augmented",
+  "train_records": 12202,
+  "val_records": 3241,
+  "author_overlap": 0,
+  "record_overlap": 0,
+  "submissions": [
+    {
+      "model": "baseline",
+      "file": "artifacts/my_note/submission_baseline.csv",
+      "sha256": "2f7db76f5c4ec46f83f835f2160d4b71c8f8a92402207f0d30dcbf8c1db1a3dc",
+      "rows": 792
+    },
+    {
+      "model": "augmented",
+      "file": "artifacts/my_note/submission_augmented.csv",
+      "sha256": "f7703d714509be064e742d23e2745c3ea052dd14b2ced6ddc065a5ac474d648d",
+      "rows": 792
+    },
+    {
+      "model": "pretrained",
+      "file": "artifacts/my_note/submission_pretrained.csv",
+      "sha256": "fb58dd028f33093ffdfdd0d056e3cb8a7751a7472ea828b87e968c274301beca",
+      "rows": 792
+    }
+  ],
+  "required_kaggle_models": [
+    "baseline",
+    "augmented"
+  ],
+  "kaggle_accepted_models": [],
+  "listening_notes_completed": false
+}

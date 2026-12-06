@@ -1,0 +1,15 @@
+{
+  "model": "pretrained",
+  "parameters": 4307302,
+  "trainable_parameters": 299754,
+  "setup_seconds": 0.11590022399832378,
+  "training_seconds": 3038.6218593999984,
+  "best_epoch": 15,
+  "val_auc": 0.7843786219464521,
+  "excluded_species": 39,
+  "epochs": 15,
+  "seed": 42,
+  "split_hash": "26c0397a1494afc99abeae4713382e7de15ea4811485e6bc557eb5583aff7565",
+  "train_records": 12202,
+  "val_records": 3241
+}
