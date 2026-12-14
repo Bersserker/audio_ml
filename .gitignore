@@ -18,3 +18,4 @@ artifacts/submission_*.csv
 .env
 kaggle.json
 /artifacts/
+/old_experiments/
